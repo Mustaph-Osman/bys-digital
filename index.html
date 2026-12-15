@@ -1,0 +1,1424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FAF9F5">
+<meta name="robots" content="index, follow">
+<meta name="author" content="BYS Digital">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BYS Digital | Custom Business Software & Automation">
+<meta property="og:description" content="Custom client portals, internal business tools and practical workflow automation for growing businesses worldwide.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://bys-digital.netlify.app/">
+
+<title>BYS Digital | AI-Powered Business Solutions</title>
+
+<meta name="description" content="BYS Digital builds custom client portals, internal business applications and AI-powered workflows for growing businesses.">
+<meta property="og:image" content="https://bys-digital.netlify.app/preview.png.jpg">
+
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        olive: '#5C7D41',
+        forest: '#3D542B',
+        cream: '#FAF9F5',
+        charcoal: '#1F2933',
+        muted: '#667085',
+        sage: '#EAF0E4'
+      },
+      fontFamily: {
+        sans: ['DM Sans', 'sans-serif'],
+        serif: ['Playfair Display', 'serif']
+      }
+    }
+  }
+}
+</script>
+
+<style>
+* { box-sizing:border-box; }
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:#FAF9F5;
+  color:#1F2933;
+}
+
+.logo-bys {
+  font-family:'Playfair Display',serif;
+  font-weight:800;
+  letter-spacing:-1.5px;
+}
+
+.logo-digital {
+  font-family:'DM Sans',sans-serif;
+  font-weight:600;
+  letter-spacing:-.5px;
+}
+
+.gradient-text {
+  background:linear-gradient(110deg,#5C7D41,#3D542B);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.btn-primary {
+  background:#5C7D41;
+  color:#fff;
+  transition:all .25s ease;
+}
+
+.btn-primary:hover {
+  background:#3D542B;
+  transform:translateY(-2px);
+  box-shadow:0 8px 24px rgba(61,84,43,.18);
+}
+
+.card {
+  background:#FFFFFF;
+  border:1px solid #E8E8E1;
+  transition:all .25s ease;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  border-color:#A7B996;
+  box-shadow:0 15px 35px rgba(31,41,51,.07);
+}
+
+.glass {
+  background:rgba(255,255,255,.94);
+  border:1px solid #E8E8E1;
+  box-shadow:0 20px 60px rgba(31,41,51,.08);
+}
+
+.dashboard-line {
+  height:8px;
+  border-radius:20px;
+  background:#E8EDE3;
+}
+
+.dashboard-line span {
+  display:block;
+  height:100%;
+  border-radius:20px;
+  background:#5C7D41;
+}
+
+.faq-answer { display:none; }
+.faq-item.open .faq-answer { display:block; }
+.faq-icon { transition:transform .2s; }
+.faq-item.open .faq-icon { transform:rotate(45deg); }
+
+.demo-tab:hover {
+  background:#5C7D41;
+  color:white;
+  border-color:#5C7D41;
+}
+
+.demo-tab.active {
+  background:#5C7D41;
+  color:white;
+  border-color:#5C7D41;
+}
+
+.mobile-menu { display:none; }
+.mobile-menu.show { display:flex; }
+
+input,select,textarea {
+  color:#1F2933;
+  color-scheme:light;
+}
+
+input::placeholder,textarea::placeholder {
+  color:#98A09A;
+}
+
+input:focus,select:focus,textarea:focus {
+  border-color:#5C7D41;
+  outline:none;
+  box-shadow:0 0 0 3px rgba(92,125,65,.12);
+}
+
+.hero-decoration {
+  background:radial-gradient(circle,rgba(92,125,65,.13),transparent 70%);
+}
+
+section { scroll-margin-top:85px; }
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    transition:none!important;
+    animation:none!important;
+  }
+}
+</style>
+</head>
+
+<body>
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:bg-white focus:px-4 focus:py-3 focus:rounded-lg">Skip to content</a>
+
+<!-- NAVIGATION -->
+
+<header class="fixed top-0 w-full z-50 bg-[#FAF9F5]/95 backdrop-blur-xl border-b border-[#E8E8E1]">
+
+<nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+
+<a href="#home" aria-label="BYS Digital home" class="flex items-center gap-2">
+  <span class="logo-bys text-3xl text-[#3D542B]">BYS</span>
+  <span class="logo-digital text-xl text-[#1F2933]">Digital</span>
+</a>
+
+<div class="hidden md:flex items-center gap-8 text-sm font-semibold text-[#667085]">
+  <a href="#services" class="hover:text-[#3D542B]">Services</a>
+  <a href="#demos" class="hover:text-[#3D542B]">Live Demos</a>
+  <a href="#process" class="hover:text-[#3D542B]">Process</a>
+  <a href="#faq" class="hover:text-[#3D542B]">FAQ</a>
+</div>
+
+<a href="#contact" class="hidden sm:inline-flex btn-primary px-5 py-3 rounded-lg text-sm font-bold">
+Book a Free Discovery Call →
+</a>
+
+<button id="menuBtn" class="md:hidden text-2xl p-2" aria-label="Toggle navigation" aria-expanded="false">
+☰
+</button>
+
+</nav>
+
+<div id="mobileMenu" class="mobile-menu flex-col gap-5 px-6 pb-6 md:hidden text-[#667085] font-semibold">
+<a href="#services">Services</a>
+<a href="#demos">Live Demos</a>
+<a href="#process">Process</a>
+<a href="#faq">FAQ</a>
+<a href="#contact" class="text-[#3D542B]">Book a Free Strategy Call →</a>
+</div>
+
+</header>
+
+
+<main id="main-content">
+
+<!-- HERO SECTION -->
+
+<section id="home" class="relative overflow-hidden pt-36 pb-24 md:pt-48 md:pb-32">
+
+<div class="absolute w-[700px] h-[700px] hero-decoration top-0 right-0 pointer-events-none"></div>
+
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center relative">
+
+<div>
+
+<div class="inline-flex items-center gap-2 border border-[#A7B996] bg-[#EAF0E4] rounded-full px-4 py-2 text-xs text-[#3D542B] font-bold mb-8">
+
+<span class="w-2 h-2 bg-[#5C7D41] rounded-full animate-pulse"></span>
+
+INDEPENDENT DIGITAL PRODUCT & AUTOMATION STUDIO
+
+</div>
+
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-[#1F2933]">
+
+We Build Practical Business Software & Client Portals
+
+<span class="gradient-text">Designed Around Your Business.</span>
+
+</h1>
+
+<p class="mt-7 text-lg text-[#667085] leading-8 max-w-xl">
+
+Replace scattered spreadsheets, repetitive admin, and disconnected tools with clear, purpose-built digital systems.
+
+BYS Digital helps service businesses improve client experiences, organize operations, and automate routine work — without the complexity of a large software project.
+
+</p>
+
+<div class="flex flex-col sm:flex-row gap-4 mt-9">
+
+<a href="#contact" class="btn-primary px-7 py-4 rounded-xl font-bold text-center">
+Discuss Your Project →
+</a>
+
+<a href="#demos" class="border border-[#D9DED4] hover:bg-[#EAF0E4] px-7 py-4 rounded-xl font-bold text-center">
+Explore Live Demos
+</a>
+
+</div>
+
+<div class="flex flex-wrap gap-6 mt-10 text-sm text-[#667085]">
+<span>✓ Clear scope before build</span>
+<span>✓ Built around your workflow</span>
+<span>✓ Practical, maintainable tools</span>
+</div>
+
+</div>
+
+
+<!-- DASHBOARD PREVIEW -->
+
+<div class="relative">
+
+<div class="glass rounded-2xl p-4">
+
+<div class="flex items-center justify-between border-b border-[#E8E8E1] pb-4">
+
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-red-400"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+<div class="w-3 h-3 rounded-full bg-green-500"></div>
+</div>
+
+<span class="text-xs text-[#98A09A]">BYS DIGITAL · SAMPLE WORKSPACE</span>
+
+<span class="text-xs text-[#5C7D41]">● Dashboard</span>
+
+</div>
+
+<div class="grid grid-cols-4 gap-3 mt-5">
+
+<aside class="hidden sm:block col-span-1 space-y-5 border-r border-[#E8E8E1] pr-3">
+
+<div class="font-bold text-sm">Workspace</div>
+<div class="text-xs text-[#5C7D41]">▣ Dashboard</div>
+<div class="text-xs text-[#98A09A]">▤ Projects</div>
+<div class="text-xs text-[#98A09A]">♧ Clients</div>
+<div class="text-xs text-[#98A09A]">⚙ Settings</div>
+
+</aside>
+
+<div class="col-span-4 sm:col-span-3">
+
+<div class="flex justify-between items-center mb-5">
+
+<div>
+<p class="text-xs text-[#98A09A]">BUSINESS OVERVIEW</p>
+<h3 class="font-bold text-xl mt-1">Good morning, Alex 👋</h3>
+</div>
+
+<div class="w-9 h-9 rounded-full bg-[#EAF0E4] text-[#3D542B] flex items-center justify-center font-bold">A</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-3">
+
+<div class="bg-[#FAF9F5] rounded-xl p-4">
+<p class="text-xs text-[#667085]">Active Projects</p>
+<p class="text-2xl font-bold mt-2">24</p>
+<p class="text-xs text-[#5C7D41] mt-1">↑ 12% this month</p>
+</div>
+
+<div class="bg-[#FAF9F5] rounded-xl p-4">
+<p class="text-xs text-[#667085]">Pending Tasks</p>
+<p class="text-2xl font-bold mt-2">08</p>
+<p class="text-xs text-orange-500 mt-1">Needs attention</p>
+</div>
+
+<div class="bg-[#FAF9F5] rounded-xl p-4">
+<p class="text-xs text-[#667085]">Total Clients</p>
+<p class="text-2xl font-bold mt-2">156</p>
+</div>
+
+<div class="bg-[#FAF9F5] rounded-xl p-4">
+<p class="text-xs text-[#667085]">Completed</p>
+<p class="text-2xl font-bold mt-2">92%</p>
+</div>
+
+</div>
+
+<div class="bg-[#FAF9F5] rounded-xl p-4 mt-4">
+
+<div class="flex justify-between text-sm mb-4">
+<span class="font-semibold">Project Progress</span>
+<span class="text-[#5C7D41]">78%</span>
+</div>
+
+<div class="dashboard-line">
+<span style="width:78%"></span>
+</div>
+
+<div class="flex justify-between text-xs text-[#98A09A] mt-3">
+<span>Tasks completed</span>
+<span>39 / 50</span>
+</div>
+
+</div>
+
+<div class="mt-4 space-y-3">
+
+<div class="flex justify-between text-xs text-[#667085]">
+<span>Recent Activity</span>
+<span>View all →</span>
+</div>
+
+<div class="flex items-center gap-3 text-xs">
+<span class="w-7 h-7 rounded-lg bg-[#EAF0E4] text-[#5C7D41] flex items-center justify-center">✓</span>
+Client approved a new proposal
+<span class="ml-auto text-[#98A09A]">2m ago</span>
+</div>
+
+<div class="flex items-center gap-3 text-xs">
+<span class="w-7 h-7 rounded-lg bg-[#EAF0E4] text-[#5C7D41] flex items-center justify-center">↗</span>
+New project was created
+<span class="ml-auto text-[#98A09A]">1h ago</span>
+</div>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="absolute -bottom-5 -left-5 bg-white border border-[#E8E8E1] shadow-lg rounded-xl p-4 hidden sm:block">
+<div class="text-xs text-[#667085]">Workflow automation</div>
+<div class="text-[#5C7D41] font-bold mt-1">● Running smoothly</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+
+<!-- TRUST STRIP -->
+
+<section class="border-y border-[#E8E8E1] bg-white py-7">
+
+<div class="max-w-6xl mx-auto px-6 text-center">
+
+<p class="text-xs tracking-[3px] text-[#98A09A] uppercase mb-5">
+REMOTE-FIRST · WORKING WITH CLIENTS WORLDWIDE
+</p>
+
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-4 text-[#3D542B] font-bold">
+<span>Accounting Firms</span>
+<span>Digital Agencies</span>
+<span>Consultants</span>
+<span>Professional Services</span>
+<span>Small & Growing Teams</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GLOBAL DELIVERY -->
+<section class="py-16 bg-[#FAF9F5]">
+<div class="max-w-6xl mx-auto px-6 grid md:grid-cols-[1.2fr_.8fr] gap-8 items-center">
+<div>
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">A REMOTE-FIRST PARTNER</p>
+<h2 class="text-2xl md:text-3xl font-extrabold mt-3">Good digital work has no borders.</h2>
+<p class="text-[#667085] leading-7 mt-4">BYS Digital works remotely and welcomes inquiries from businesses in the United States, United Kingdom, Canada, Australia, Europe, and other markets. Communication, scope, delivery milestones, and support are agreed clearly before a project starts.</p>
+</div>
+<div class="rounded-2xl border border-[#D9DED4] bg-white p-6">
+<p class="font-bold text-[#3D542B]">Our approach</p>
+<ul class="mt-4 space-y-3 text-sm text-[#667085]">
+<li>✓ Remote discovery and collaboration</li>
+<li>✓ Written scope and agreed milestones</li>
+<li>✓ Transparent handover and walkthrough</li>
+<li>✓ Solutions sized to your actual needs</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center max-w-2xl mx-auto mb-14">
+
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">WHAT WE BUILD</p>
+
+<h2 class="text-3xl md:text-5xl font-extrabold mt-4">
+Software that works <span class="gradient-text">the way you do.</span>
+</h2>
+
+<p class="text-[#667085] mt-5 leading-7">
+We start with the workflow problem, then recommend a right-sized digital solution — not technology for its own sake.
+</p>
+
+</div>
+
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<article class="card p-8 rounded-2xl">
+
+<div class="text-3xl mb-6">🖥️</div>
+
+<h3 class="text-xl font-bold text-[#3D542B]">Client Portals</h3>
+
+<p class="text-[#667085] leading-7 mt-4">
+Give your clients a professional, structured place to share documents, follow progress, view updates, and communicate with your team. Add access controls appropriate to the project.
+</p>
+
+<ul class="text-sm text-[#475467] space-y-3 mt-6">
+<li>✓ Client dashboards</li>
+<li>✓ Document management</li>
+<li>✓ Project status tracking</li>
+</ul>
+
+</article>
+
+
+<article class="card p-8 rounded-2xl">
+
+<div class="text-3xl mb-6">⚙️</div>
+
+<h3 class="text-xl font-bold text-[#3D542B]">Internal Business Tools</h3>
+
+<p class="text-[#667085] leading-7 mt-4">
+Bring your operations together with custom dashboards, employee systems, project management, and business applications.
+</p>
+
+<ul class="text-sm text-[#475467] space-y-3 mt-6">
+<li>✓ Custom admin panels</li>
+<li>✓ Team management</li>
+<li>✓ Business reporting</li>
+</ul>
+
+</article>
+
+
+<article class="card p-8 rounded-2xl">
+
+<div class="text-3xl mb-6">🤖</div>
+
+<h3 class="text-xl font-bold text-[#3D542B]">AI & Workflow Automation</h3>
+
+<p class="text-[#667085] leading-7 mt-4">
+Automate repetitive tasks, connect your tools, and create smarter workflows that reduce manual work.
+</p>
+
+<ul class="text-sm text-[#475467] space-y-3 mt-6">
+<li>✓ Automated notifications</li>
+<li>✓ AI-assisted workflows</li>
+<li>✓ Third-party integrations</li>
+</ul>
+
+</article>
+
+</div>
+</div>
+</section>
+
+
+<!-- OLD WAY VS NEW WAY -->
+
+<section class="py-24 bg-[#F0F2EA] border-y border-[#E5E8DF]">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="text-center mb-14">
+
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">THE DIFFERENCE</p>
+
+<h2 class="text-3xl md:text-5xl font-extrabold mt-4">
+Stop managing chaos.<br>
+<span class="gradient-text">Start running your business.</span>
+</h2>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<div class="rounded-2xl bg-white border border-red-100 p-8">
+
+<div class="flex items-center gap-3 mb-8">
+<span class="text-2xl">❌</span>
+<h3 class="text-2xl font-bold">The Old Way</h3>
+</div>
+
+<div class="space-y-6">
+
+<div class="flex gap-4">
+<span>📧</span>
+<div><b>Scattered emails</b><p class="text-sm text-[#667085] mt-1">Important conversations lost in overflowing inboxes.</p></div>
+</div>
+
+<div class="flex gap-4">
+<span>📁</span>
+<div><b>Lost files & documents</b><p class="text-sm text-[#667085] mt-1">Information spread across drives and folders.</p></div>
+</div>
+
+<div class="flex gap-4">
+<span>🐌</span>
+<div><b>Slow manual work</b><p class="text-sm text-[#667085] mt-1">Repetitive tasks wasting valuable working hours.</p></div>
+</div>
+
+<div class="flex gap-4">
+<span>😓</span>
+<div><b>Frustrated clients</b><p class="text-sm text-[#667085] mt-1">Constant follow-ups just to get simple updates.</p></div>
+</div>
+
+</div>
+</div>
+
+
+<div class="rounded-2xl bg-white border border-[#C8D7BC] p-8">
+
+<div class="flex items-center gap-3 mb-8">
+<span class="text-2xl">✓</span>
+<h3 class="text-2xl font-bold text-[#3D542B]">The Custom Portal Way</h3>
+</div>
+
+<div class="space-y-6">
+
+<div class="flex gap-4">
+<span>📊</span>
+<div><b>One central dashboard</b><p class="text-sm text-[#667085] mt-1">Everything organized in one convenient workspace.</p></div>
+</div>
+
+<div class="flex gap-4">
+<span>🔐</span>
+<div><b>Organized document access</b><p class="text-sm text-[#667085] mt-1">A structured place for clients and teams to work.</p></div>
+</div>
+
+<div class="flex gap-4">
+<span>⚡</span>
+<div><b>Automated tracking</b><p class="text-sm text-[#667085] mt-1">Let your systems handle repetitive processes.</p></div>
+</div>
+
+<div class="flex gap-4">
+<span>😊</span>
+<div><b>Happier clients</b><p class="text-sm text-[#667085] mt-1">Clear updates and a smoother client experience.</p></div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- LIVE DEMOS -->
+
+<section id="demos" class="py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center max-w-2xl mx-auto mb-14">
+
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">SAMPLE EXPERIENCES · ILLUSTRATIVE DEMOS</p>
+
+<h2 class="text-3xl md:text-5xl font-extrabold mt-4">
+See what we can <span class="gradient-text">build for you.</span>
+</h2>
+
+<p class="text-[#667085] mt-5">
+Explore illustrative concepts that show the kinds of workflows BYS Digital can help design. These previews use sample data and are not live client systems.
+</p>
+
+</div>
+
+
+<div class="grid md:grid-cols-3 gap-6">
+
+
+<!-- ACCOUNTING -->
+
+<article class="card rounded-2xl overflow-hidden">
+
+<div class="h-44 bg-gradient-to-br from-[#3D542B] to-[#819B68] p-6 flex items-end">
+
+<div class="bg-white/20 border border-white/30 rounded-lg p-4 w-full text-white">
+<div class="text-xs">ACCOUNTING DASHBOARD</div>
+<div class="flex justify-between mt-3">
+<div><div class="text-2xl font-bold">$24,850</div><div class="text-xs">Outstanding invoices</div></div>
+<div class="text-3xl">📊</div>
+</div>
+</div>
+
+</div>
+
+<div class="p-7">
+
+<span class="text-xs text-[#5C7D41] font-bold uppercase">DEMO 01</span>
+
+<h3 class="text-xl font-bold mt-2">Accounting Client Portal</h3>
+
+<p class="text-sm text-[#667085] leading-6 mt-3">
+Invoice tracking, document uploads, tax deadlines, and client communication in one place.
+</p>
+
+<button class="demo-tab mt-6 w-full border border-[#D9DED4] rounded-lg py-3 font-bold transition" data-demo="accounting">
+Preview Demo →
+</button>
+
+</div>
+</article>
+
+
+<!-- AGENCY -->
+
+<article class="card rounded-2xl overflow-hidden">
+
+<div class="h-44 bg-gradient-to-br from-[#536C45] to-[#9BAB84] p-6 flex items-end">
+
+<div class="bg-white/20 border border-white/30 rounded-lg p-4 w-full text-white">
+<div class="text-xs">PROJECT WORKSPACE</div>
+<div class="mt-3 font-bold">Website Redesign</div>
+<div class="dashboard-line mt-3"><span style="width:65%;background:white"></span></div>
+<div class="text-xs mt-2">65% completed</div>
+</div>
+
+</div>
+
+<div class="p-7">
+
+<span class="text-xs text-[#5C7D41] font-bold uppercase">DEMO 02</span>
+
+<h3 class="text-xl font-bold mt-2">Agency Project Tracker</h3>
+
+<p class="text-sm text-[#667085] leading-6 mt-3">
+Manage projects, assign tasks, monitor deadlines, and keep clients updated.
+</p>
+
+<button class="demo-tab mt-6 w-full border border-[#D9DED4] rounded-lg py-3 font-bold transition" data-demo="agency">
+Preview Demo →
+</button>
+
+</div>
+</article>
+
+
+<!-- CRM -->
+
+<article class="card rounded-2xl overflow-hidden">
+
+<div class="h-44 bg-gradient-to-br from-[#3D542B] to-[#83A477] p-6 flex items-end">
+
+<div class="bg-white/20 border border-white/30 rounded-lg p-4 w-full text-white">
+<div class="text-xs">BOOKING OVERVIEW</div>
+<div class="text-2xl font-bold mt-2">18 Bookings</div>
+<div class="text-xs mt-2">This week's appointments</div>
+</div>
+
+</div>
+
+<div class="p-7">
+
+<span class="text-xs text-[#5C7D41] font-bold uppercase">DEMO 03</span>
+
+<h3 class="text-xl font-bold mt-2">Service Booking & CRM</h3>
+
+<p class="text-sm text-[#667085] leading-6 mt-3">
+Capture leads, schedule appointments, manage customer records, and track follow-ups.
+</p>
+
+<button class="demo-tab mt-6 w-full border border-[#D9DED4] rounded-lg py-3 font-bold transition" data-demo="crm">
+Preview Demo →
+</button>
+
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+
+<!-- DEMO MODAL -->
+
+<div id="demoModal" class="hidden fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+<div class="bg-white border border-[#E8E8E1] rounded-2xl max-w-2xl w-full p-6 md:p-9 relative shadow-2xl">
+
+<button id="closeModal" class="absolute top-4 right-5 text-2xl text-[#667085] hover:text-[#3D542B]" aria-label="Close demo">×</button>
+
+<div class="text-xs text-[#5C7D41] font-bold uppercase tracking-widest">INTERACTIVE SAMPLE</div>
+
+<h3 id="modalTitle" class="text-2xl font-bold mt-3">Demo Workspace</h3>
+
+<p id="modalDescription" class="text-[#667085] text-sm mt-2"></p>
+
+<div id="modalContent" class="mt-7"></div>
+
+<p class="text-xs text-[#98A09A] mt-7">Concept demonstration only. Sample data, not a connected production application.</p>
+
+<a href="#contact" id="modalCTA" class="block text-center btn-primary rounded-lg py-3 mt-5 font-bold">
+Build something like this →
+</a>
+
+</div>
+</div>
+
+
+<!-- PROCESS -->
+
+<section id="process" class="py-24 bg-[#F0F2EA] border-y border-[#E5E8DF]">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="text-center mb-16">
+
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">HOW IT WORKS</p>
+
+<h2 class="text-3xl md:text-5xl font-extrabold mt-4">
+From idea to launch in <span class="gradient-text">three steps.</span>
+</h2>
+
+<p class="text-[#667085] mt-5">
+A simple, collaborative process designed to get you moving quickly.
+</p>
+
+</div>
+
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="text-center">
+
+<div class="w-16 h-16 rounded-2xl bg-[#EAF0E4] border border-[#C8D7BC] flex items-center justify-center text-2xl font-extrabold text-[#3D542B] mx-auto">01</div>
+
+<h3 class="text-xl font-bold mt-7">15-Min Discovery Call</h3>
+
+<p class="text-[#667085] text-sm leading-7 mt-4">
+We understand your business, identify operational challenges, and discuss what your ideal solution looks like.
+</p>
+
+</div>
+
+
+<div class="text-center">
+
+<div class="w-16 h-16 rounded-2xl bg-[#EAF0E4] border border-[#C8D7BC] flex items-center justify-center text-2xl font-extrabold text-[#3D542B] mx-auto">02</div>
+
+<h3 class="text-xl font-bold mt-7">Prototype & Review</h3>
+
+<p class="text-[#667085] text-sm leading-7 mt-4">
+We map the key screens and workflow, agree on scope, and prepare a prototype timeline based on the project requirements.
+</p>
+
+</div>
+
+
+<div class="text-center">
+
+<div class="w-16 h-16 rounded-2xl bg-[#EAF0E4] border border-[#C8D7BC] flex items-center justify-center text-2xl font-extrabold text-[#3D542B] mx-auto">03</div>
+
+<h3 class="text-xl font-bold mt-7">Launch & Handover</h3>
+
+<p class="text-[#667085] text-sm leading-7 mt-4">
+After approval, we finalize your solution, test its workflows, and hand it over with guidance.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- FAQ -->
+
+<section id="faq" class="py-24">
+
+<div class="max-w-3xl mx-auto px-6">
+
+<div class="text-center mb-14">
+
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">QUESTIONS & ANSWERS</p>
+
+<h2 class="text-3xl md:text-5xl font-extrabold mt-4">
+Frequently asked questions.
+</h2>
+
+</div>
+
+
+<div class="space-y-4">
+
+<div class="faq-item border border-[#E8E8E1] bg-white rounded-xl p-6">
+
+<button class="faq-question flex items-center justify-between w-full text-left font-bold gap-4" aria-expanded="false">
+How quickly can you build my application?
+<span class="faq-icon text-[#5C7D41] text-2xl">+</span>
+</button>
+
+<p class="faq-answer text-[#667085] text-sm leading-7 mt-4">
+Timelines depend on the agreed scope, integrations, content, and testing. We provide a realistic schedule before work begins.
+</p>
+
+</div>
+
+
+<div class="faq-item border border-[#E8E8E1] bg-white rounded-xl p-6">
+
+<button class="faq-question flex items-center justify-between w-full text-left font-bold gap-4" aria-expanded="false">
+Do I need technical knowledge?
+<span class="faq-icon text-[#5C7D41] text-2xl">+</span>
+</button>
+
+<p class="faq-answer text-[#667085] text-sm leading-7 mt-4">
+Not at all. We handle the technical implementation and explain how to use your application in straightforward language.
+</p>
+
+</div>
+
+
+<div class="faq-item border border-[#E8E8E1] bg-white rounded-xl p-6">
+
+<button class="faq-question flex items-center justify-between w-full text-left font-bold gap-4" aria-expanded="false">
+What technologies do you use?
+<span class="faq-icon text-[#5C7D41] text-2xl">+</span>
+</button>
+
+<p class="faq-answer text-[#667085] text-sm leading-7 mt-4">
+We select tools based on your requirements, budget, data needs, and the level of customization required. We explain the trade-offs before implementation.
+</p>
+
+</div>
+
+
+<div class="faq-item border border-[#E8E8E1] bg-white rounded-xl p-6">
+
+<button class="faq-question flex items-center justify-between w-full text-left font-bold gap-4" aria-expanded="false">
+How much does a custom application cost?
+<span class="faq-icon text-[#5C7D41] text-2xl">+</span>
+</button>
+
+<p class="faq-answer text-[#667085] text-sm leading-7 mt-4">
+Pricing depends on functionality, complexity, integrations, and ongoing support. Contact us to discuss your requirements and receive a project-specific proposal.
+</p>
+
+</div>
+
+
+<div class="faq-item border border-[#E8E8E1] bg-white rounded-xl p-6">
+
+<button class="faq-question flex items-center justify-between w-full text-left font-bold gap-4" aria-expanded="false">
+Can you automate my existing business processes?
+<span class="faq-icon text-[#5C7D41] text-2xl">+</span>
+</button>
+
+<p class="faq-answer text-[#667085] text-sm leading-7 mt-4">
+Yes. We can assess your current workflow and identify opportunities to automate repetitive tasks, connect systems, and improve information flow.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact" class="py-24 bg-[#F0F2EA] border-t border-[#E5E8DF]">
+
+<div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-start">
+
+<div>
+
+<p class="text-[#5C7D41] text-sm font-bold tracking-widest uppercase">LET'S BUILD SOMETHING</p>
+
+<h2 class="text-4xl md:text-5xl font-extrabold mt-5 leading-tight">
+Your next business tool starts with <span class="gradient-text">one conversation.</span>
+</h2>
+
+<p class="text-[#667085] mt-6 leading-8">
+Tell us what is slowing your business down. Let's explore how a custom portal, internal app, or automated workflow can help.
+</p>
+
+
+<div class="mt-10 space-y-6">
+
+<div class="flex gap-4 items-center">
+<div class="w-12 h-12 rounded-xl bg-[#E0E9D8] flex items-center justify-center">📅</div>
+<div>
+<div class="font-bold">Free Strategy Call</div>
+<div class="text-sm text-[#667085]">Start with a 15-minute conversation.</div>
+</div>
+</div>
+
+
+<div class="flex gap-4 items-center">
+<div class="w-12 h-12 rounded-xl bg-[#E0E9D8] flex items-center justify-center">🌍</div>
+<div>
+<div class="font-bold">Working Worldwide</div>
+<div class="text-sm text-[#667085]">United States · United Kingdom · Canada · Australia · Europe · Worldwide</div>
+</div>
+</div>
+
+
+<div class="flex gap-4 items-center">
+<div class="w-12 h-12 rounded-xl bg-[#E0E9D8] flex items-center justify-center">✉️</div>
+<div>
+<div class="font-bold">Email Us</div>
+<a href="mailto:mustaph2008ty@gmail.com" class="text-sm text-[#5C7D41] hover:underline">
+mustaph2008ty@gmail.com
+</a>
+</div>
+</div>
+
+
+<div class="flex gap-4 items-center">
+<div class="w-12 h-12 rounded-xl bg-[#E0E9D8] flex items-center justify-center">💼</div>
+<div>
+<div class="font-bold">Connect on LinkedIn</div>
+<a href="https://www.linkedin.com/in/mustaf-osman-89799b3b7" target="_blank" rel="noopener noreferrer" class="text-sm text-[#5C7D41] hover:underline">
+Visit LinkedIn Profile →
+</a>
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- CONTACT FORM -->
+
+<div class="bg-white border border-[#E8E8E1] rounded-2xl p-7 md:p-9 shadow-sm">
+
+<h3 class="text-2xl font-bold">Tell us about your project</h3>
+
+<p class="text-sm text-[#667085] mt-2 mb-7">
+Share a few details. Your inquiry will be submitted securely through this website.
+</p>
+
+
+<form id="contactForm" name="project-inquiry" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field" class="space-y-5">
+<input type="hidden" name="form-name" value="project-inquiry">
+<p class="hidden" aria-hidden="true"><label>Leave this field empty: <input name="bot-field"></label></p>
+
+<div>
+
+<label for="name" class="block text-sm font-semibold mb-2">Your Name *</label>
+
+<input id="name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="John Smith" class="w-full bg-[#FAF9F5] border border-[#E1E5DC] rounded-lg px-4 py-3">
+
+</div>
+
+
+<div>
+
+<label for="email" class="block text-sm font-semibold mb-2">Company Email *</label>
+
+<input id="email" name="email" type="email" required maxlength="150" autocomplete="email" placeholder="john@company.com" class="w-full bg-[#FAF9F5] border border-[#E1E5DC] rounded-lg px-4 py-3">
+
+</div>
+
+
+<div>
+
+<label for="company" class="block text-sm font-semibold mb-2">Company Name</label>
+
+<input id="company" name="company" type="text" maxlength="120" autocomplete="organization" placeholder="Your company" class="w-full bg-[#FAF9F5] border border-[#E1E5DC] rounded-lg px-4 py-3">
+
+</div>
+
+
+<div>
+
+<label for="tool" class="block text-sm font-semibold mb-2">What tool do you need? *</label>
+
+<select id="tool" name="tool" required class="w-full bg-[#FAF9F5] border border-[#E1E5DC] rounded-lg px-4 py-3">
+
+<option value="">Select a solution</option>
+<option>Accounting Client Portal</option>
+<option>Agency Project Tracker</option>
+<option>Service Booking & CRM</option>
+<option>Internal Business Application</option>
+<option>AI & Workflow Automation</option>
+<option>Something else</option>
+
+</select>
+
+</div>
+
+
+<div>
+
+<label for="details" class="block text-sm font-semibold mb-2">Project Details *</label>
+
+<textarea id="details" name="details" rows="4" required maxlength="2000" placeholder="What are you trying to improve? Which tools or process do you use today?" class="w-full bg-[#FAF9F5] border border-[#E1E5DC] rounded-lg px-4 py-3"></textarea>
+
+</div>
+
+
+<button type="submit" class="btn-primary w-full rounded-lg py-4 font-bold">
+Send Project Inquiry →
+</button>
+
+<p class="text-xs text-[#98A09A] text-center">
+Please do not include passwords, payment details, or confidential client information.
+</p>
+
+</form>
+
+</div>
+</div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="bg-white border-t border-[#E8E8E1] py-10">
+
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+
+<div>
+
+<div class="flex items-center gap-2">
+<span class="logo-bys text-3xl text-[#3D542B]">BYS</span>
+<span class="logo-digital text-xl text-[#1F2933]">Digital</span>
+</div>
+
+<p class="text-xs text-[#667085] mt-2">
+Custom digital tools and smarter workflows for growing businesses.
+</p>
+
+</div>
+
+
+<div class="flex flex-wrap justify-center gap-6 text-sm text-[#667085]">
+
+<a href="#services" class="hover:text-[#3D542B]">Services</a>
+<a href="#demos" class="hover:text-[#3D542B]">Demos</a>
+<a href="#process" class="hover:text-[#3D542B]">Process</a>
+
+<a href="https://www.linkedin.com/in/mustaf-osman-89799b3b7" target="_blank" rel="noopener noreferrer" class="hover:text-[#3D542B]">LinkedIn</a>
+
+<a href="mailto:mustaph2008ty@gmail.com" class="hover:text-[#3D542B]">Email</a>
+
+</div>
+
+
+<p class="text-xs text-[#98A09A]">
+© <span id="year"></span> BYS Digital. All rights reserved.
+</p>
+
+</div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+
+menuBtn.addEventListener('click', () => {
+
+  const open = mobileMenu.classList.toggle('show');
+
+  menuBtn.setAttribute('aria-expanded', String(open));
+
+  menuBtn.textContent = open ? '✕' : '☰';
+
+});
+
+mobileMenu.querySelectorAll('a').forEach(link => {
+
+  link.addEventListener('click', () => {
+
+    mobileMenu.classList.remove('show');
+
+    menuBtn.setAttribute('aria-expanded', 'false');
+
+    menuBtn.textContent = '☰';
+
+  });
+
+});
+
+
+// FAQ ACCORDION
+
+document.querySelectorAll('.faq-question').forEach(button => {
+
+  button.addEventListener('click', () => {
+
+    const item = button.closest('.faq-item');
+
+    const isOpen = item.classList.toggle('open');
+
+    button.setAttribute('aria-expanded', String(isOpen));
+
+  });
+
+});
+
+
+// INTERACTIVE DEMO DATA
+
+const demoData = {
+
+accounting: {
+
+title:'Accounting Client Portal',
+
+description:'A sample client experience for accounting and bookkeeping firms.',
+
+content:`
+
+<div class="grid grid-cols-2 gap-3">
+
+<div class="bg-[#FAF9F5] p-4 rounded-xl">
+<p class="text-xs text-[#667085]">Outstanding invoices</p>
+<p class="text-2xl font-bold mt-2">$24,850</p>
+</div>
+
+<div class="bg-[#FAF9F5] p-4 rounded-xl">
+<p class="text-xs text-[#667085]">Documents received</p>
+<p class="text-2xl font-bold mt-2">42</p>
+</div>
+
+</div>
+
+<div class="mt-5 font-bold">Recent Documents</div>
+
+<div class="mt-3 space-y-2">
+
+<div class="bg-[#FAF9F5] p-3 rounded-lg flex justify-between text-sm">
+<span>📄 Annual Tax Return.pdf</span>
+<span class="text-[#5C7D41]">Received</span>
+</div>
+
+<div class="bg-[#FAF9F5] p-3 rounded-lg flex justify-between text-sm">
+<span>📄 Bank Statement.pdf</span>
+<span class="text-orange-500">Pending</span>
+</div>
+
+<div class="bg-[#FAF9F5] p-3 rounded-lg flex justify-between text-sm">
+<span>📄 Expense Report.xlsx</span>
+<span class="text-[#5C7D41]">Received</span>
+</div>
+
+</div>
+
+<button class="bg-[#5C7D41] text-white rounded-lg px-4 py-3 mt-5 text-sm font-bold" onclick="demoAlert('Sample document upload selected.')">
++ Upload Document
+</button>
+
+`
+
+},
+
+
+agency: {
+
+title:'Agency Project Tracker',
+
+description:'A centralized project workspace for creative and digital agencies.',
+
+content:`
+
+<div class="bg-[#FAF9F5] rounded-xl p-4">
+
+<div class="flex justify-between">
+<b>Website Redesign</b>
+<span class="text-[#5C7D41]">65%</span>
+</div>
+
+<div class="dashboard-line mt-4">
+<span style="width:65%"></span>
+</div>
+
+<p class="text-xs text-[#667085] mt-3">13 of 20 tasks completed</p>
+
+</div>
+
+<div class="mt-5 font-bold">Project Tasks</div>
+
+<div class="space-y-3 mt-3">
+
+<label class="flex gap-3 bg-[#FAF9F5] p-3 rounded-lg text-sm">
+<input type="checkbox" checked> Initial wireframes
+</label>
+
+<label class="flex gap-3 bg-[#FAF9F5] p-3 rounded-lg text-sm">
+<input type="checkbox" checked> Brand direction approved
+</label>
+
+<label class="flex gap-3 bg-[#FAF9F5] p-3 rounded-lg text-sm">
+<input type="checkbox"> Homepage development
+</label>
+
+<label class="flex gap-3 bg-[#FAF9F5] p-3 rounded-lg text-sm">
+<input type="checkbox"> Final client review
+</label>
+
+</div>
+
+`
+
+},
+
+
+crm: {
+
+title:'Service Booking & CRM',
+
+description:'A sample booking and customer relationship management workspace.',
+
+content:`
+
+<div class="grid grid-cols-2 gap-3">
+
+<div class="bg-[#FAF9F5] p-4 rounded-xl">
+<p class="text-xs text-[#667085]">Weekly bookings</p>
+<p class="text-2xl font-bold mt-2">18</p>
+</div>
+
+<div class="bg-[#FAF9F5] p-4 rounded-xl">
+<p class="text-xs text-[#667085]">New leads</p>
+<p class="text-2xl font-bold mt-2">12</p>
+</div>
+
+</div>
+
+<div class="mt-5 font-bold">Upcoming Appointments</div>
+
+<div class="space-y-2 mt-3">
+
+<div class="bg-[#FAF9F5] p-3 rounded-lg flex justify-between text-sm">
+<span>Alex Morgan</span>
+<span class="text-[#5C7D41]">09:30 AM</span>
+</div>
+
+<div class="bg-[#FAF9F5] p-3 rounded-lg flex justify-between text-sm">
+<span>Sarah Johnson</span>
+<span class="text-[#5C7D41]">11:00 AM</span>
+</div>
+
+<div class="bg-[#FAF9F5] p-3 rounded-lg flex justify-between text-sm">
+<span>Michael Lee</span>
+<span class="text-[#5C7D41]">02:00 PM</span>
+</div>
+
+</div>
+
+<button class="bg-[#5C7D41] text-white rounded-lg px-4 py-3 mt-5 text-sm font-bold" onclick="demoAlert('Sample booking form opened.')">
++ New Booking
+</button>
+
+`
+
+}
+
+};
+
+
+// DEMO MODAL
+
+const modal = document.getElementById('demoModal');
+
+function openDemo(key) {
+
+  const demo = demoData[key];
+
+  if (!demo) return;
+
+  document.getElementById('modalTitle').textContent = demo.title;
+
+  document.getElementById('modalDescription').textContent = demo.description;
+
+  document.getElementById('modalContent').innerHTML = demo.content;
+
+  modal.classList.remove('hidden');
+
+  modal.classList.add('flex');
+
+  document.body.style.overflow = 'hidden';
+
+  document.getElementById('closeModal').focus();
+
+}
+
+
+function closeDemo() {
+
+  modal.classList.add('hidden');
+
+  modal.classList.remove('flex');
+
+  document.body.style.overflow = '';
+
+}
+
+
+function demoAlert(message) {
+
+  alert(message + ' This is a demonstration, not a connected production system.');
+
+}
+
+
+document.querySelectorAll('[data-demo]').forEach(button => {
+
+  button.addEventListener('click', () => {
+
+    openDemo(button.dataset.demo);
+
+  });
+
+});
+
+
+document.getElementById('closeModal').addEventListener('click', closeDemo);
+
+
+document.getElementById('modalCTA').addEventListener('click', closeDemo);
+
+
+modal.addEventListener('click', event => {
+
+  if (event.target === modal) closeDemo();
+
+});
+
+
+document.addEventListener('keydown', event => {
+
+  if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+
+    closeDemo();
+
+  }
+
+});
+
+
+// The project inquiry form uses Netlify Forms (HTML POST).
+// Netlify must detect the form during deployment for submissions to be stored.
+
+
+// CURRENT YEAR
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
