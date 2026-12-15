@@ -5,6 +5,8 @@ Official marketing website for BYS Digital — a remote-first digital product an
 ## Pages
 - `index.html` — homepage, services, illustrative demos, FAQs, and Netlify inquiry form.
 - `success.html` — form submission confirmation page.
+- `404.html` — branded page for missing URLs.
+- `_headers` — baseline browser security headers.
 - `privacy.html` — website privacy notice.
 - `terms.html` — website terms of use.
 - `robots.txt` and `sitemap.xml` — search engine crawl guidance.
@@ -21,7 +23,9 @@ The homepage form is named `project-inquiry` and uses Netlify Forms. After deplo
 
 ## Before launch
 - Verify the live domain and canonical URL if a custom domain is connected.
-- Configure Netlify form notifications.
+- Configure Netlify email notifications for the `project-inquiry` form and confirm the recipient email.
+- Submit a real test inquiry and verify it appears in Netlify Forms and reaches the inbox.
 - Test the site at mobile, tablet, and desktop widths.
 - Review privacy and terms text for the actual business setup and applicable law.
-- Replace illustrative demo content with real case studies only when permission and evidence exist.
+- Keep sample dashboards and interactive previews clearly labelled as illustrative until genuine client case studies are available.
+- Add a custom domain and matching business email when available; update canonical, sitemap, and social image URLs at that time.
