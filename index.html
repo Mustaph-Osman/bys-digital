@@ -1011,7 +1011,7 @@ Share a few details. Your inquiry will be sent through our website form.
 
 
 <div id="formStatus" class="hidden mb-5 rounded-xl border px-4 py-4 text-sm leading-6" role="status" aria-live="polite"></div>
-<form id="contactForm" name="project-inquiry" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field" accept-charset="UTF-8" class="space-y-5">
+<form id="contactForm" name="project-inquiry" method="POST" action="/success" data-netlify="true" netlify-honeypot="bot-field" accept-charset="UTF-8" class="space-y-5">
 <input type="hidden" name="form-name" value="project-inquiry">
 <input type="hidden" name="subject" value="New BYS Digital project inquiry">
 <p class="hidden" aria-hidden="true"><label>Leave this field empty: <input name="bot-field"></label></p>
@@ -1440,7 +1440,7 @@ if (contactForm && formStatus) {
     formStatus.textContent = 'Sending your project inquiry…';
     try {
       const body = new URLSearchParams(new FormData(contactForm)).toString();
-      const response = await fetch('/', {
+      const response = await fetch('/__forms.html', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body
