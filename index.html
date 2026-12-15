@@ -1010,6 +1010,7 @@ Share a few details. Your inquiry will be sent through our website form.
 </p>
 
 
+<div id="formStatus" class="hidden mb-5 rounded-xl border px-4 py-4 text-sm leading-6" role="status" aria-live="polite"></div>
 <form id="contactForm" name="project-inquiry" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field" accept-charset="UTF-8" class="space-y-5">
 <input type="hidden" name="form-name" value="project-inquiry">
 <input type="hidden" name="subject" value="New BYS Digital project inquiry">
@@ -1421,6 +1422,44 @@ document.addEventListener('keydown', event => {
 
 });
 
+
+// Submit the project inquiry to Netlify in the background so visitors
+// receive an on-page confirmation instead of relying on a separate success URL.
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+if (contactForm && formStatus) {
+  contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    const originalButtonText = submitButton ? submitButton.textContent : '';
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending…';
+    }
+    formStatus.className = 'mb-5 rounded-xl border border-[#E1E5DC] bg-[#EAF0E4] px-4 py-4 text-sm leading-6 text-[#3D542B]';
+    formStatus.textContent = 'Sending your project inquiry…';
+    try {
+      const body = new URLSearchParams(new FormData(contactForm)).toString();
+      const response = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body
+      });
+      if (!response.ok) throw new Error('Form submission failed');
+      contactForm.reset();
+      contactForm.classList.add('hidden');
+      formStatus.className = 'mb-5 rounded-xl border border-[#A7B996] bg-[#EAF0E4] px-5 py-5 text-sm leading-7 text-[#3D542B]';
+      formStatus.innerHTML = '<strong class="block text-lg mb-1">Thank you for reaching out!</strong><span>Your project inquiry has been submitted successfully. The BYS Digital team will review your message and get back to you.</span>';
+    } catch (error) {
+      formStatus.className = 'mb-5 rounded-xl border border-red-200 bg-red-50 px-4 py-4 text-sm leading-6 text-red-800';
+      formStatus.textContent = 'We could not submit your inquiry. Please check your internet connection and try again, or email mustaph2008ty@gmail.com.';
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = originalButtonText;
+      }
+    }
+  });
+}
 
 // The project inquiry form uses Netlify Forms (HTML POST).
 // Netlify must detect the form during deployment for submissions to be stored.
